@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Management System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="page-content">
+    <div class="welcome-section">
+      <h1>Welcome to the Employee Management System</h1>
+      <p>This application is a user-friendly platform designed to provide quick access to essential features and information. It emphasizes simplicity, clarity, and smooth navigation, ensuring users can easily explore different sections without confusion. The app is built with a clean interface and responsive design, making it accessible across devices.</p>
+    </div>
+
+    <!-- Sidebar -->
+    <div id="mySidenav" class="sidenav">
+      <h2>MAIN MENU</h2>
+      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="new-contact.html"><i class="fas fa-user-plus"></i> New Contact</a>
+      <a href="view-contacts.html"><i class="fas fa-users"></i> View Contacts</a>
+    </div>
+
+    <!-- Menu button -->
+    <span class="menu-btn" onclick="openNav()">&#9776; Menu</span>
+
+    <div class="content-card">
+      <div class="card-header">
+        <h3><i class="fas fa-chart-pie"></i> Department Distribution</h3>
+        <span class="text-light">Staff Allocation per Dept</span>
+      </div>
+
+      <div class="dept-stats-container">
+        <div class="dept-item">
+          <div class="dept-info">
+            <span class="dept-name">Engineering</span>
+            <span class="dept-count">42 Employees</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill blue" style="width: 75%;"></div>
+          </div>
+        </div>
+
+        <div class="dept-item">
+          <div class="dept-info">
+            <span class="dept-name">Marketing</span>
+            <span class="dept-count">18 Employees</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill green" style="width: 40%;"></div>
+          </div>
+        </div>
+
+        <div class="dept-item">
+          <div class="dept-info">
+            <span class="dept-name">Finance</span>
+            <span class="dept-count">12 Employees</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill orange" style="width: 25%;"></div>
+          </div>
+        </div>
+
+        <div class="dept-item">
+          <div class="dept-info">
+            <span class="dept-name">Human Resources</span>
+            <span class="dept-count">8 Employees</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill red" style="width: 15%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="welcome-text">
+      <h2>Welcome to the dashboard</h2>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
+
+

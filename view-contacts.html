@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View All Contacts — Employee Management System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body class="view-contacts-page">
+
+  <main class="page-content">
+    <h1>View All Contacts</h1>
+    
+    <!-- Search Bar -->
+    <div class="search-container">
+      <input type="text" id="search-input" placeholder="Search employees by name, email, department..." class="search-input">
+      <i class="fas fa-search search-icon"></i>
+    </div>
+
+    <div class="table-wrap">
+      <table class="contacts-table">
+        <caption class="visually-hidden">Employee contacts</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="contacts-table__th-sort">Name</th>
+            <th scope="col" class="contacts-table__th-sort">Email</th>
+            <th scope="col" class="contacts-table__th-sort">Phone</th>
+            <th scope="col" class="contacts-table__th-sort">Department</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="contacts-table-body">
+          <tr
+            data-name="Amala Dlamini"
+            data-email="amala.dlamini@company.com"
+            data-phone="+2547 000 0000"
+            data-department=""
+            data-position="Office Assistant"
+          >
+            <td>Amala Dlamini</td>
+            <td>amala.dlamini@company.com</td>
+            <td>+254723456789</td>
+            <td>Engineering</td>
+            <td class="contacts-table__actions">
+              <button type="button" class="btn btn--small btn--details" data-action="details">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Details
+              </button>
+              <button type="button" class="btn btn--small btn--edit" data-action="edit">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Edit
+              </button>
+              <button type="button" class="btn btn--small btn--delete" data-action="delete">
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i> Delete
+              </button>
+            </td>
+          </tr>
+          <tr
+            data-name="Carrie Wahu"
+            data-email="c.wahu@company.com"
+            data-phone="+2547 111 1111"
+            data-department="Human Resources"
+            data-position="HR Assistant"
+          >
+            <td>Carrie Wahu</td>
+            <td>c.wahu@company.com</td>
+            <td>+254727564849</td>
+            <td>Finance</td>
+            <td class="contacts-table__actions">
+              <button type="button" class="btn btn--small btn--details" data-action="details">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Details
+              </button>
+              <button type="button" class="btn btn--small btn--edit" data-action="edit">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Edit
+              </button>
+              <button type="button" class="btn btn--small btn--delete" data-action="delete">
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i> Delete
+              </button>
+            </td>
+          </tr>
+          <tr
+            data-name="Denzel Onyango"
+            data-email="denzel.onyango@company.com"
+            data-phone="+2547 24246373"
+            data-department="Finance"
+            data-position="Accountant"
+          >
+            <td>Denzel Onyango</td>
+            <td>denzel.onyango@company.com</td>
+            <td>+254724246373</td>
+            <td>Engineering</td>
+            <td class="contacts-table__actions">
+              <button type="button" class="btn btn--small btn--details" data-action="details">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Details
+              </button>
+              <button type="button" class="btn btn--small btn--edit" data-action="edit">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Edit
+              </button>
+              <button type="button" class="btn btn--small btn--delete" data-action="delete">
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i> Delete
+              </button>
+            </td>
+          </tr>
+          <tr
+            data-name="Jonny Sinao"
+            data-email="jonny.sinao@company.com"
+            data-phone="+25473478900"
+            data-department="Information Technology"
+            data-position="IT Support"
+          >
+            <td>Jonny Sinao</td>
+            <td>jonny.sinao@company.com</td>
+            <td>+25473478900</td>
+            <td>Human Resources</td>
+            <td class="contacts-table__actions">
+              <button type="button" class="btn btn--small btn--details" data-action="details">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Details
+              </button>
+              <button type="button" class="btn btn--small btn--edit" data-action="edit">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Edit
+              </button>
+              <button type="button" class="btn btn--small btn--delete" data-action="delete">
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i> Delete
+              </button>
+            </td>
+          </tr>
+          <tr
+            data-name="Christine Mogeni"
+            data-email="christine.mogeni@company.com"
+            data-phone="+254725375647"
+            data-department="Marketing"
+            data-position="Team Lead"
+          >
+            <td>Christine Mogeni</td>
+            <td>christine.mogeni@company.com</td>
+            <td>+254725375647;</td>
+            <td>Operations</td>
+            <td class="contacts-table__actions">
+              <button type="button" class="btn btn--small btn--details" data-action="details">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Details
+              </button>
+              <button type="button" class="btn btn--small btn--edit" data-action="edit">
+                <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Edit
+              </button>
+              <button type="button" class="btn btn--small btn--delete" data-action="delete">
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i> Delete
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Contact — Employee Management System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+
+  <main class="page-content">
+    
+
+    <div class="form-panel">
+      <div class="form-panel__header">
+        <h1 class="form-panel__title">Add New Contact</h1>
+        <a class="form-panel__close" href="index.html" aria-label="Close and return home" title="Close">&times;</a>
+      </div>
+
+      <form class="contact-form" id="employee-contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName" autocomplete="name" placeholder="Enter full name">
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="Enter Email">
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+2547-- -- --">
+        </div>
+
+        <div class="form-row">
+          <label for="department">Department</label>
+          <input type="text" id="department" name="department" placeholder="e.g. Human Resources">
+        </div>
+
+        <div class="form-row">
+          <label for="position">Position</label>
+          <input type="text" id="position" name="position" autocomplete="organization-title" placeholder="e.g. Systems Analyst">
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Submit</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
